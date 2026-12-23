@@ -1,0 +1,19 @@
+{
+  "name": "kiln-lang",
+  "version": "0.2.0",
+  "description": "Config language",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.0.0",
+    "typescript": "^5.9.3"
+  }
+}

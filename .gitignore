@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Node / TypeScript
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Rust
+target/
+
+# Go
+*.exe
+*.test
+*.out
+
+# Java
+target/
+*.class
+*.jar
+
+# Benchmarks / temp
+bench.kl
+bench_*.kl
+bench_once*
+_bench_*.ts
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.codeolite/
