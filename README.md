@@ -6,7 +6,7 @@ A JSON-like config language made to be better **opinionatedly** by F&FDevs
 [![PyPI](https://img.shields.io/badge/PyPI-kiln--lang-blue.svg)](https://pypi.org/project/kiln-lang/)
 [![npm](https://img.shields.io/badge/npm-kiln--lang-red.svg)](https://www.npmjs.com/package/kiln-lang)
 [![Go](https://img.shields.io/badge/Go-kiln-00ADD8.svg)](https://pkg.go.dev/github.com/F-FDevs/Kiln/Go)
-[![Crates.io](https://img.shields.io/badge/crates.io-kiln-orange.svg)](https://crates.io/crates/kiln)
+[![Crates.io](https://img.shields.io/badge/crates.io-kiln-orange.svg)](https://crates.io/crates/kiln-lang)
 [![Maven Central](https://img.shields.io/badge/Maven%20Central-1.0.0-blueviolet.svg)](https://central.sonatype.com/artifact/com.flowmination/kiln)
 
 ## Overview
