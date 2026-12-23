@@ -43,7 +43,7 @@ prod : *base
 | Python | `kiln-lang` | `pip install kiln-lang` | [`py/`](./py) |
 | TypeScript/JS | `kiln-lang` | `npm install kiln-lang` | [`ts/`](./ts) |
 | Go | `kiln` | `go get github.com/F-FDevs/Kiln/Go` | [`Go/`](./Go) |
-| Rust | `kiln` | `cargo add kiln` | [`rust/`](./rust) |
+| Rust | `kiln` | `cargo add kiln-lang` | [`rust/`](./rust) |
 | Java | `com.flowmination:kiln` | Maven Central (1.0.0) | [`Java/`](./Java) |
 
 ## Language
